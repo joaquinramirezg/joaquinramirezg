@@ -1,6 +1,6 @@
 # Hi, I'm Joaquin Ramirez
 
-Machine learning engineer and data scientist, now an MSBA candidate at **UCLA Anderson ('27)** in Los Angeles, headed for AI product management, product-focused data science, ML engineering, and forward deployed engineering.
+Machine learning engineer and data scientist, now an MSBA candidate at **UCLA Anderson ('27)** in Los Angeles, headed for ML engineering, product-focused data science, AI product management, and forward deployed engineering.
 
 Over the last three years I shipped production systems across HR technology, consulting, and consumer industries. Most recently I led development of Crehana's AI copilot and agentic platform (LangChain and LangGraph agents, RAG over a 1.2M+ vector corpus in Qdrant), used by 1300+ organizations and 48K+ users across Latin America. As a data scientist I built real-time fraud detection across a network of financial institutions, combinatorial optimization for contract allocation, computer vision for document intake, and retail sales forecasting.
 
@@ -10,7 +10,7 @@ That work is proprietary, so the case studies live on my portfolio:
 
 ## Projects
 
-- [AlwaysHome](https://github.com/joaquinramirezg/alwayshome) ([live app](https://alwayshome-mvp.vercel.app)): tells Los Angeles homeowners on California's FAIR Plan which fire-safety fixes cut their wildfire risk most per dollar, and what their policy would really pay. Built in one day with two classmates at the UCLA Anderson MSBA Vibathon; I built the AI policy reader, the house-loss model (cross-validated AUC 0.80 on 4,525 homes) and the platform.
+- [AlwaysHome](https://github.com/joaquinramirezg/alwayshome) ([live app](https://alwayshome-mvp.vercel.app) · [project page](https://joaquinramirez.dev/projects/alwayshome/)): tells Los Angeles homeowners on California's FAIR Plan which fire-safety fixes cut their wildfire risk most per dollar, and what their policy would really pay. Built in one day with two classmates at the UCLA Anderson MSBA Vibathon; I built the AI policy reader, the house-loss model (cross-validated AUC 0.80 on 4,525 homes) and the platform.
 - [GENIE](https://github.com/joaquinramirezg/genie-llm-chatbot): my undergraduate thesis, LoRA fine-tuning Falcon-7B for a Spanish-language university-regulations chatbot.
 - [safe docs](https://github.com/joaquinramirezg/safe-docs): a college platform where opening a shared document requires a live face check.
 
