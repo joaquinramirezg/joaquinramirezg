@@ -10,6 +10,7 @@ That work is proprietary, so the case studies live on my portfolio:
 
 ## Projects
 
+- [AlwaysHome](https://github.com/joaquinramirezg/alwayshome) ([live app](https://alwayshome-mvp.vercel.app)): tells Los Angeles homeowners on California's FAIR Plan which fire-safety fixes cut their wildfire risk most per dollar, and what their policy would really pay. Built in one day with two classmates at the UCLA Anderson MSBA Vibathon; I built the AI policy reader, the house-loss model (cross-validated AUC 0.80 on 4,525 homes) and the platform.
 - [GENIE](https://github.com/joaquinramirezg/genie-llm-chatbot): my undergraduate thesis, LoRA fine-tuning Falcon-7B for a Spanish-language university-regulations chatbot.
 - [safe docs](https://github.com/joaquinramirezg/safe-docs): a college platform where opening a shared document requires a live face check.
 
