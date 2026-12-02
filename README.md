@@ -10,6 +10,7 @@ That work is proprietary, so the case studies live on my portfolio:
 
 ## Projects
 
+- [Risk Radar](https://github.com/joaquinramirezg/risk-radar) ([live site](https://risk-radar-ten.vercel.app) · [project page](https://joaquinramirez.dev/projects/risk-radar/)): what the S&P 100 is suddenly worried about. It compares every company's 10-K risk factors with last year's (80 of 102 added or expanded AI risk), answers questions with an AI analyst that cites the exact sentence behind every claim (83% of answers correct on a published eval, $0.0006 an answer), and made 808 public forecasts to be graded on the 2027 filings. Solo project.
 - [AlwaysHome](https://github.com/joaquinramirezg/alwayshome) ([live app](https://alwayshome-mvp.vercel.app) · [project page](https://joaquinramirez.dev/projects/alwayshome/)): tells Los Angeles homeowners on California's FAIR Plan which fire-safety fixes cut their wildfire risk most per dollar, and what their policy would really pay. Built in one day with two classmates at the UCLA Anderson MSBA Vibathon; I built the AI policy reader, the house-loss model (cross-validated AUC 0.80 on 4,525 homes) and the platform.
 - [GENIE](https://github.com/joaquinramirezg/genie-llm-chatbot): my undergraduate thesis, LoRA fine-tuning Falcon-7B for a Spanish-language university-regulations chatbot.
 - [safe docs](https://github.com/joaquinramirezg/safe-docs): a college platform where opening a shared document requires a live face check.
