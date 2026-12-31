@@ -1,6 +1,6 @@
 # Hi, I'm Joaquin Ramirez
 
-Machine learning engineer. I build AI that companies actually use. Now an MSBA candidate at **UCLA Anderson ('27)** in Los Angeles, headed for ML and AI engineering, product-focused data science, AI product management, and forward deployed engineering.
+Machine learning engineer. I build LLM agents, retrieval and ML models that run in production, and I measure them with evals. Now an MSBA candidate at **UCLA Anderson ('27)** in Los Angeles, headed for ML and AI engineering, product-focused data science, AI product management, and forward deployed engineering.
 
 Over the last three years I shipped production systems across HR technology, consulting, and consumer industries. Most recently I led development of Crehana's AI copilot and agentic platform (LangChain and LangGraph agents, RAG over a 1.2M+ vector corpus in Qdrant), used by 1300+ organizations and 48K+ users across Latin America. As a data scientist I built real-time fraud detection across a network of financial institutions, combinatorial optimization for contract allocation, computer vision for document intake, and retail sales forecasting.
 
